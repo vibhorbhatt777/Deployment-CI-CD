@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Define character encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Make website responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website description -->
+    <meta name="description"
+          content="Sample website deployed using GitHub Actions CI/CD">
+
+    <!-- Website title -->
+    <title>GitHub Actions CI/CD Demo</title>
+
+    <!-- Connect external CSS file -->
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- Connect external JavaScript file -->
+    <script src="./js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="card">
+
+            <p class="eyebrow">
+                AUTOMATED DEPLOYMENT DEMO
+            </p>
+
+            <h1 id="page-title">
+                Hello, GitHub Actions!
+            </h1>
+
+            <p class="intro">
+                This website is automatically deployed
+                using GitHub Actions whenever you push
+                code to the main branch.
+            </p>
+
+            <!-- JavaScript status -->
+            <div class="status" role="status" aria-live="polite">
+
+                <span class="status-dot"></span>
+
+                <span id="status-text">
+                    Checking JavaScript...
+                </span>
+
+            </div>
+
+            <!-- Button to test JavaScript -->
+            <button id="demo-button" type="button">
+                Test JavaScript
+            </button>
+
+            <!-- Message displayed after clicking -->
+            <p id="message" class="message">
+                Click the button to test the interaction.
+            </p>
+
+        </section>
+
+        <footer>
+            Built with HTML, CSS, JavaScript and GitHub Actions.
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
